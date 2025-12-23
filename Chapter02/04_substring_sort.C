@@ -1,6 +1,6 @@
 // 03 using int instead of unsigned int in compare()
 // Build as follows:
-// $CXX 04_substring_sort.C 04_substring_sort_a.C -g -O3 -I. --std=c++17 -o 01_substring_sort
+// $CXX 04_substring_sort.C 04_substring_sort_a.C -g -O3 -I. --std=c++17 -o 04_substring_sort
 #include <algorithm>
 #include <chrono>
 #include <cstdlib>
